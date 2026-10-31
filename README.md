@@ -1,4 +1,4 @@
-# Sanity (sanity)
+# Sanity
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,227 +66,239 @@
 
 Sanity is a composable content platform providing a headless CMS with a real-time collaborative editor (Sanity Studio) and a powerful HTTP API for managing structured content. The Sanity Content Lake stores content as flexible documents queryable via GROQ (Graph-Relational Object Queries). Key API capabilities include document querying, mutations, real-time listening, asset management, project management, webhooks, scheduling, roles and permissions, vector embeddings, and AI-powered content agents.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sanity/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sanity/refs/heads/main/apis.yml)
+**Areas:** Headless CMS · Content Management · GROQ · Real-Time · Structured Content · Developer Platform
 
-## Scope
+## Sanity on APIs.io
 
-- **Type:** Index
+Everything profiled for Sanity is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sanity/](https://apis.io/providers/sanity/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (10)
 
-- Headless CMS
-- Content Management
-- GROQ
-- Real-Time
-- Structured Content
-- Developer Platform
+- [Sanity Mutation API](https://apis.io/apis/sanity/sanity-mutation-api/) — The Sanity Mutation API enables creating, updating, patching, and deleting documents in Content Lake. Mutations are submitted as arrays of operations…
+- [Sanity Roles API](https://apis.io/apis/sanity/sanity-roles-api/) — The Sanity Roles API provides endpoints for managing user roles and permissions within Sanity projects. Supports predefined roles (Administrator,…
+- [Sanity Scheduling API](https://apis.io/apis/sanity/sanity-scheduling-api/) — The Sanity Scheduling API enables scheduling content for future publication or unpublication at specific times, supporting editorial workflows and content…
+- [Sanity Embeddings Index API](https://apis.io/apis/sanity/sanity-embeddings-index-api/) — The Sanity Embeddings Index API enables creating and managing vector embedding indexes for Content Lake documents, supporting semantic search and AI-powered…
+- [Sanity Assets API](https://apis.io/apis/sanity/sanity-assets-api/) — The Sanity Assets API handles uploading, retrieving, and managing file and image assets in Content Lake. Assets are stored as documents and referenced from…
+- [Sanity Listen API](https://apis.io/apis/sanity/sanity-listen-api/) — The Sanity Listen API provides real-time event streaming via Server-Sent Events (SSE) for content changes in a dataset. Clients can subscribe to a GROQ…
+- [Sanity Mutations API](https://apis.io/apis/sanity/sanity-mutations-api/) — Create, update, and delete document operations
+- [Sanity Projects API](https://apis.io/apis/sanity/sanity-projects-api/) — The Sanity Projects API enables programmatic management of Sanity projects including creating projects, managing datasets, configuring CORS origins,…
+- [Sanity Query API](https://apis.io/apis/sanity/sanity-query-api/) — GROQ query operations against Content Lake
+- [Sanity Webhooks API](https://apis.io/apis/sanity/sanity-webhooks-api/) — The Sanity Webhooks API enables configuring event-driven notifications for content changes. Webhooks can be created to trigger on document create, update,…
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-02
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Arazzo workflows (14)
 
-### Sanity Query API
+Multi-step workflows that chain operations into a business task.
 
-The Sanity Query API enables querying Content Lake documents using GROQ (Graph-Relational Object Queries). Supports GET for queries under 11 KB and POST for larger queries. Available at both the standard API endpoint and a CDN endpoint for edge-cached results. Supports perspectives (drafts, published), result source maps, and query explain functionality.
+- [Sanity Bootstrap Project](https://apis.io/arazzos/sanity/sanity-bootstrap-project-workflow/)
+- [Sanity Bulk Delete by Query](https://apis.io/arazzos/sanity/sanity-bulk-delete-by-query-workflow/)
+- [Sanity Compare Draft and Published](https://apis.io/arazzos/sanity/sanity-compare-draft-and-published-workflow/)
+- [Sanity Create and Verify Document](https://apis.io/arazzos/sanity/sanity-create-and-verify-document-workflow/)
+- [Sanity Discover Project Datasets](https://apis.io/arazzos/sanity/sanity-discover-project-datasets-workflow/)
+- [Sanity Issue Token for Project](https://apis.io/arazzos/sanity/sanity-issue-token-for-project-workflow/)
+- [Sanity Provision Dataset](https://apis.io/arazzos/sanity/sanity-provision-dataset-workflow/)
+- [Sanity Publish Draft Document](https://apis.io/arazzos/sanity/sanity-publish-draft-document-workflow/)
+- [Sanity Query Then Patch Document](https://apis.io/arazzos/sanity/sanity-query-then-patch-document-workflow/)
+- [Sanity Register Webhook for Query](https://apis.io/arazzos/sanity/sanity-register-webhook-for-query-workflow/)
+- [Sanity Rename Project](https://apis.io/arazzos/sanity/sanity-rename-project-workflow/)
+- [Sanity Replace Document Asset](https://apis.io/arazzos/sanity/sanity-replace-document-asset-workflow/)
+- [Sanity Upload Asset and Reference](https://apis.io/arazzos/sanity/sanity-upload-asset-and-reference-workflow/)
+- [Sanity Upsert Document](https://apis.io/arazzos/sanity/sanity-upsert-document-workflow/)
 
-- **Human URL:** [https://www.sanity.io/docs/http-query](https://www.sanity.io/docs/http-query)
+#### AsyncAPI (1)
 
-#### Tags
+Event-driven and webhook contracts.
 
-- GROQ
-- Query
-- Content Lake
-- CDN
+- [Sanity GROQ-Powered Webhooks](https://apis.io/asyncapis/sanity/sanity-webhooks-asyncapi/)
 
-#### Properties
+#### Event channels (3)
 
-- [Documentation](https://www.sanity.io/docs/http-query)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/sanity/refs/heads/main/openapi/sanity-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [JSON Schema](json-schema/sanity-document-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sanity-webhook-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Individual events and webhooks the provider emits.
 
-### Sanity Mutation API
+- [document/create](https://apis.io/channels/sanity/document-create/)
+- [document/delete](https://apis.io/channels/sanity/document-delete/)
+- [document/update](https://apis.io/channels/sanity/document-update/)
 
-The Sanity Mutation API enables creating, updating, patching, and deleting documents in Content Lake. Mutations are submitted as arrays of operations (create, createOrReplace, createIfNotExists, patch, delete) against a dataset endpoint.
+#### GraphQL (1)
 
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
+GraphQL schemas.
 
-#### Tags
+- [Sanity GraphQL API](https://apis.io/graphqls/sanity/sanity-graphql/)
 
-- Mutation
-- Documents
-- CRUD
-- Content Lake
+#### MCP servers (2)
 
-#### Properties
+Model Context Protocol servers that expose the API to agents.
 
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [MCP Server](https://apis.io/servers/sanity/mcp-server/)
+- [sanity](https://apis.io/servers/sanity/sanity/)
 
-### Sanity Assets API
+#### Agentic access (1)
 
-The Sanity Assets API handles uploading, retrieving, and managing file and image assets in Content Lake. Assets are stored as documents and referenced from content documents.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
+- [Sanity Agentic Access](https://apis.io/agentic-access/sanity/sanity-agentic-access/)
 
-#### Tags
+#### JSON Schema (11)
 
-- Assets
-- Images
-- Files
-- Upload
+The data models the API reads and writes.
 
-#### Properties
+- [AssetDocument](https://apis.io/schemas/sanity/sanity-assetdocument/)
+- [Dataset](https://apis.io/schemas/sanity/sanity-dataset/)
+- [Sanity Document](https://apis.io/schemas/sanity/sanity-document/)
+- [MutationResponse](https://apis.io/schemas/sanity/sanity-mutationresponse/)
+- [MutationsRequest](https://apis.io/schemas/sanity/sanity-mutationsrequest/)
+- [Project](https://apis.io/schemas/sanity/sanity-project/)
+- [QueryResponse](https://apis.io/schemas/sanity/sanity-queryresponse/)
+- [Token](https://apis.io/schemas/sanity/sanity-token/)
+- [TokenWithKey](https://apis.io/schemas/sanity/sanity-tokenwithkey/)
+- [Sanity Webhook](https://apis.io/schemas/sanity/sanity-webhook/)
+- [WebhookInput](https://apis.io/schemas/sanity/sanity-webhookinput/)
 
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### JSON Structure (2)
 
-### Sanity Projects API
+Data models expressed in JSON Structure.
 
-The Sanity Projects API enables programmatic management of Sanity projects including creating projects, managing datasets, configuring CORS origins, managing access tokens, and checking user permissions. Authentication uses Bearer tokens.
+- [Sanity Document Structure](https://apis.io/json-structure/sanity/sanity-document-structure/)
+- [Sanity Structure](https://apis.io/json-structure/sanity/sanity-structure/)
 
-- **Human URL:** [https://www.sanity.io/docs/projects-api](https://www.sanity.io/docs/projects-api)
+#### JSON-LD (1)
 
-#### Tags
+Linked-data contexts for the provider's vocabulary.
 
-- Projects
-- Datasets
-- Access Control
-- Tokens
+- [Sanity Context](https://apis.io/jsonld/sanity/sanity-context/)
 
-#### Properties
+#### Vocabulary (1)
 
-- [Documentation](https://www.sanity.io/docs/projects-api)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The provider's domain terms, defined.
 
-### Sanity Webhooks API
+- [Sanity Vocabulary](https://apis.io/vocabularies/sanity/sanity-vocabulary/)
 
-The Sanity Webhooks API enables configuring event-driven notifications for content changes. Webhooks can be created to trigger on document create, update, delete, and publish events with customizable filter expressions.
+#### Examples (2)
 
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
+Example requests and responses.
 
-#### Tags
+- [Sanity Mutate Documents Example](https://apis.io/examples/sanity/sanity-mutate-documents-example/)
+- [Sanity Query Documents Example](https://apis.io/examples/sanity/sanity-query-documents-example/)
 
-- Webhooks
-- Events
-- Notifications
-- Real-Time
+#### Collections (13)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Documentation](https://www.sanity.io/docs/webhooks)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/sanity/refs/heads/main/asyncapi/sanity-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Sanity HTTP API](https://apis.io/collections/sanity/open-sanity/)
+- [Sanity HTTP Assets API](https://apis.io/collections/sanity/open-sanity-assets-api/)
+- [Sanity HTTP Assets Listen API](https://apis.io/collections/sanity/open-sanity-listen-api/)
+- [Sanity HTTP Assets Mutations API](https://apis.io/collections/sanity/open-sanity-mutations-api/)
+- [Sanity HTTP Assets Projects API](https://apis.io/collections/sanity/open-sanity-projects-api/)
+- [Sanity HTTP Assets Query API](https://apis.io/collections/sanity/open-sanity-query-api/)
+- [Sanity HTTP Assets Webhooks API](https://apis.io/collections/sanity/open-sanity-webhooks-api/)
+- [Sanity HTTP Assets API](https://apis.io/collections/sanity/postman-sanity-assets-api/)
+- [Sanity HTTP Assets Listen API](https://apis.io/collections/sanity/postman-sanity-listen-api/)
+- [Sanity HTTP Assets Mutations API](https://apis.io/collections/sanity/postman-sanity-mutations-api/)
+- [Sanity HTTP Assets Projects API](https://apis.io/collections/sanity/postman-sanity-projects-api/)
+- [Sanity HTTP Assets Query API](https://apis.io/collections/sanity/postman-sanity-query-api/)
+- [Sanity HTTP Assets Webhooks API](https://apis.io/collections/sanity/postman-sanity-webhooks-api/)
 
-### Sanity Listen API
+#### Governance rules (3)
 
-The Sanity Listen API provides real-time event streaming via Server-Sent Events (SSE) for content changes in a dataset. Clients can subscribe to a GROQ query and receive real-time notifications when matching documents change.
+Spectral rulesets for the provider's contracts.
 
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
+- [Sanity — asyncapi rules](https://apis.io/rules/sanity/sanity-asyncapi-spectral-rules/)
+- [Sanity — jsonschema rules](https://apis.io/rules/sanity/sanity-jsonschema-spectral-rules/)
+- [Sanity API Rules](https://apis.io/rules/sanity/sanity-rules/)
 
-#### Tags
+#### Security (4)
 
-- Real-Time
-- SSE
-- Events
-- Streaming
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Properties
+- [Sanity Authentication](https://apis.io/security/sanity/sanity-authentication/)
+- [Sanity Domain Security](https://apis.io/security/sanity/sanity-domain-security/)
+- [Sanity Trust Center](https://apis.io/security/sanity/sanity-trust-center/)
+- [Sanity Vulnerability Disclosure](https://apis.io/security/sanity/sanity-vulnerability-disclosure/)
 
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Plans and pricing (1)
 
-### Sanity Roles API
+Published plans, tiers and prices.
 
-The Sanity Roles API provides endpoints for managing user roles and permissions within Sanity projects. Supports predefined roles (Administrator, Read+Write, Read, Viewer) and custom role management.
+- [Sanity Plans Pricing](https://apis.io/plans/sanity/sanity-plans-pricing/)
 
-- **Human URL:** [https://www.sanity.io/docs/roles-reference](https://www.sanity.io/docs/roles-reference)
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Roles
-- Permissions
-- Access Control
-- Security
+- [Sanity Rate Limits](https://apis.io/rate-limits/sanity/sanity-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [Documentation](https://www.sanity.io/docs/roles-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### Sanity Scheduling API
+- [Sanity Finops](https://apis.io/finops/sanity/sanity-finops/)
 
-The Sanity Scheduling API enables scheduling content for future publication or unpublication at specific times, supporting editorial workflows and content calendars.
+## Where to find this API
 
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Tags
-
-- Scheduling
-- Publishing
-- Content Calendar
-- Workflow
-
-#### Properties
-
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sanity Embeddings Index API
-
-The Sanity Embeddings Index API enables creating and managing vector embedding indexes for Content Lake documents, supporting semantic search and AI-powered content retrieval workflows.
-
-- **Human URL:** [https://www.sanity.io/docs/http-reference](https://www.sanity.io/docs/http-reference)
-
-#### Tags
-
-- Embeddings
-- Vector Search
-- AI
-- Semantic Search
-
-#### Properties
-
-- [Documentation](https://www.sanity.io/docs/http-reference)
-- [Postman Collection](collections/sanity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sanity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [LinkedIn](https://www.linkedin.com/company/sanity-io)
 - [Website](https://www.sanity.io)
 - [Documentation](https://www.sanity.io/docs)
-- [H T T P  A P I  Reference](https://www.sanity.io/docs/http-reference)
-- [Developer  Portal](https://www.sanity.io/docs)
-- [GitHub Organization](https://github.com/sanity-io)
-- [Getting Started](https://www.sanity.io/docs/getting-started-with-sanity)
-- [Java Script  S D K](https://www.npmjs.com/package/@sanity/client)
+- [Getting started](https://www.sanity.io/docs/getting-started-with-sanity)
 - [Pricing](https://www.sanity.io/pricing)
-- [Community](https://slack.sanity.io)
 - [Blog](https://www.sanity.io/blog)
-- [Status Page](https://status.sanity.io)
-- [Vocabulary](vocabulary/sanity-vocabulary.yml)
-- [Spectral Rules](rules/sanity-rules.yml)
-- [Capabilities](capabilities/content-management.yaml)
-- [JSON-LD](json-ld/sanity-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [M C P Server](https://github.com/sanity-io/sanity-mcp-server)
-- [Agent Skill](https://www.sanity.io/blog/introducing-sanity-agent-skills)
+- [GitHub](https://github.com/sanity-io)
+- [Status](https://status.sanity.io)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 50.6** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.0 |
+| Contract quality | 70.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 62.4 |
+| Access clarity | 26.3 |
+
+**Agent readiness 46.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 27.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sanity/](https://apis.io/providers/sanity/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sanity: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sanity/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
